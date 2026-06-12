@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Awalé - Version 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Awalé - Deux joueurs</h1>
+
+<div class="scores">
+  <div>Nord : <span id="capNord">0</span></div>
+  <div>Sud : <span id="capSud">0</span></div>
+  <div>Total graines : <span id="totalSeeds">0</span></div>
+</div>
+
+<div id="status">Chargement...</div>
+
+<div id="board" class="board"></div>
+
+<button id="newGameBtn">Nouvelle Partie</button>
+<button onclick="showRules()">Règles du jeu</button>
+
+<!-- MODAL REGLES -->
+<div id="rulesModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeRules()">&times;</span>
+    <h2>Règles de l'Awalé</h2>
+    <ul>
+      <li>Chaque joueur possède 7 cases.</li>
+      <li>Chaque case contient 5 graines au départ.</li>
+      <li>Les graines sont distribuées dans le sens antihoraire.</li>
+      <li>Si la dernière graine tombe chez l'adversaire et fait 2 ou 3 graines, elles sont capturées.</li>
+      <li>Il est interdit d'affamer totalement l'adversaire.</li>
+      <li>Un joueur gagne à 40 graines ou plus.</li>
+      <li>La partie se termine s'il reste moins de 10 graines.</li>
+    </ul>
+  </div>
+</div>
+
+<script src="game.js"></script>
+
+</body>
+</html>
